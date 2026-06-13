@@ -1,0 +1,14 @@
+{
+    "story_text": "Once upon a time, a clever little robot named Pip lost his shiny blue gear in the Whispering Woods...",
+    "quiz": {
+        "question": "What colour gear did Pip lose?",
+        "options": [
+            "Red",
+            "Green",
+            "Blue",
+            "Yellow"
+        ],
+        "correct_answer": "Blue",
+        "explanation": "Pip lost his shiny blue gear!"
+    }
+}
